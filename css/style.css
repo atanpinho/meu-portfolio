@@ -280,6 +280,12 @@ header h1 {
 
 /* 7. CARROSSEL */
 
+.titulo-projeto-modal {
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
 .slide-imagem-reservada {
     display: flex;
     align-items: center;
@@ -297,11 +303,19 @@ header h1 {
     padding: 25px 10px;
 }
 
-.slide-conteudo h3 {
+.slide-conteudo h3,
+.slide-conteudo h4 {
     margin-bottom: 12px;
     color: var(--ouro);
     font-family: 'Playfair Display', serif;
+}
+
+.slide-conteudo h3 {
     font-size: 1.8rem;
+}
+
+.slide-conteudo h4 {
+    font-size: 1.4rem;
 }
 
 .slide-conteudo p {
