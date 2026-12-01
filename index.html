@@ -243,14 +243,50 @@
 
                     <!-- PROJETO 1: SENTINELA PARANOÁ -->
                     <div class="slide-conteudo">
+
                         <h3>Sentinela Paranoá</h3>
 
                         <p>
-                            O Sentinela Paranoá é um projeto de monitoramento
-                            ambiental participativo da bacia do Lago Paranoá,
-                            permitindo que cidadãos registrem ocorrências e
-                            contribuam para a observação e preservação ambiental.
+                            O Sentinela Paranoá é uma aplicação de Ciência Cidadã
+                            desenvolvida para promover o monitoramento ambiental
+                            comunitário da região do Lago Paranoá e de seus
+                            afluentes, em Brasília (DF).
                         </p>
+
+                        <p>
+                            A plataforma permite que moradores e visitantes
+                            registrem possíveis ocorrências ambientais por meio
+                            de informações e fotografias, contribuindo para a
+                            observação e o acompanhamento colaborativo do
+                            território.
+                        </p>
+
+                        <p>
+                            O sistema reúne registros, comentários e um mapa
+                            interativo que permite visualizar as ocorrências
+                            que possuem coordenadas geográficas.
+                        </p>
+
+                        <p>
+                            <strong>Status:</strong> protótipo funcional com
+                            testes manuais realizados. Os registros publicados
+                            representam relatos comunitários ainda não
+                            confirmados por uma análise ambiental.
+                        </p>
+
+                        <p>
+                            <strong>Funcionalidades:</strong> registro de
+                            ocorrências, envio obrigatório de fotografias,
+                            geolocalização por GPS, consulta de registros,
+                            mapa interativo e comentários da comunidade.
+                        </p>
+
+                        <p>
+                            <strong>Tecnologias:</strong> Python, FastAPI,
+                            SQLite, Leaflet, JavaScript, HTML, CSS, Uvicorn,
+                            Jinja2 e Pillow.
+                        </p>
+
                     </div>
 
                     <!-- CARROSSEL DO SENTINELA -->
@@ -259,27 +295,61 @@
                         <div class="carousel-inner">
 
                             <div class="carousel-item active">
+
                                 <img
                                     src="img/sentinela/sentinela-01.jpg"
                                     class="d-block w-100 img-fluid"
-                                    alt="Tela inicial do projeto Sentinela Paranoá"
+                                    alt="Página inicial do projeto Sentinela Paranoá"
                                     style="aspect-ratio: 16 / 9; object-fit: contain;">
+
+                                <div class="slide-conteudo">
+                                    <h4>1. Página inicial</h4>
+                                    <p>
+                                        Apresentação da plataforma e acesso às
+                                        funcionalidades de monitoramento e
+                                        registro de ocorrências ambientais.
+                                    </p>
+                                </div>
+
                             </div>
 
                             <div class="carousel-item">
+
                                 <img
                                     src="img/sentinela/sentinela-02.jpg"
                                     class="d-block w-100 img-fluid"
-                                    alt="Segunda tela do projeto Sentinela Paranoá"
+                                    alt="Preenchimento dos dados da ocorrência e geolocalização"
                                     style="aspect-ratio: 16 / 9; object-fit: contain;">
+
+                                <div class="slide-conteudo">
+                                    <h4>2. Registro e geolocalização</h4>
+                                    <p>
+                                        Preenchimento das informações da
+                                        ocorrência e utilização do recurso
+                                        de GPS para obter as coordenadas
+                                        geográficas do local.
+                                    </p>
+                                </div>
+
                             </div>
 
                             <div class="carousel-item">
+
                                 <img
                                     src="img/sentinela/sentinela-03.jpg"
                                     class="d-block w-100 img-fluid"
-                                    alt="Terceira tela do projeto Sentinela Paranoá"
+                                    alt="Ocorrência registrada e apresentada com sua fotografia"
                                     style="aspect-ratio: 16 / 9; object-fit: contain;">
+
+                                <div class="slide-conteudo">
+                                    <h4>3. Ocorrência publicada</h4>
+                                    <p>
+                                        Visualização do registro após o envio,
+                                        reunindo as informações da ocorrência
+                                        e a fotografia associada.
+                                    </p>
+                                </div>
+
                             </div>
 
                         </div>
@@ -304,27 +374,44 @@
 
                     <!-- PROJETO 2: ANALISADOR DE SENTIMENTOS -->
                     <div class="slide-conteudo">
+
                         <h3>Analisador de Sentimentos Inteligente</h3>
 
                         <p>
-                            Aplicação desenvolvida em Python que utiliza
-                            Inteligência Artificial para analisar textos em
-                            português brasileiro e identificar sentimentos
-                            expressos nas mensagens.
+                            O Analisador de Sentimentos Inteligente é uma
+                            aplicação web desenvolvida em Python que utiliza
+                            Inteligência Artificial para interpretar textos
+                            em português brasileiro e identificar os
+                            sentimentos expressos nas mensagens.
                         </p>
 
                         <p>
-                            O projeto utiliza o modelo de análise de sentimentos
-                            bertweet-pt-sentiment, disponibilizado por meio da
-                            biblioteca Pysentimiento, com interface web desenvolvida
-                            em Flask.
+                            A aplicação utiliza o modelo
+                            <strong>bertweet-pt-sentiment</strong>, disponibilizado
+                            por meio da biblioteca Pysentimiento e da plataforma
+                            Hugging Face, para realizar a análise automatizada
+                            dos textos enviados pelo usuário.
                         </p>
 
                         <p>
-                            <strong>Tecnologias:</strong>
-                            Python, Flask, Inteligência Artificial,
-                            Pysentimiento, Hugging Face, HTML5 e CSS3.
+                            A interface permite inserir uma frase ou mensagem
+                            e visualizar o resultado da análise, aproximando
+                            recursos de Inteligência Artificial de uma
+                            experiência simples de utilização.
                         </p>
+
+                        <p>
+                            <strong>Funcionalidade principal:</strong> receber
+                            um texto em português e apresentar a classificação
+                            de sentimento produzida pelo modelo de IA.
+                        </p>
+
+                        <p>
+                            <strong>Tecnologias:</strong> Python, Flask,
+                            Pysentimiento, modelo BERTweet da Hugging Face,
+                            HTML5, CSS3, Jinja2 e Gunicorn.
+                        </p>
+
                     </div>
 
                     <!-- CARROSSEL DO ANALISADOR DE SENTIMENTOS -->
@@ -333,27 +420,61 @@
                         <div class="carousel-inner">
 
                             <div class="carousel-item active">
+
                                 <img
                                     src="img/analisador-de-sentimentos/sentimentos-01.jpg"
                                     class="d-block w-100 img-fluid"
                                     alt="Tela inicial do Analisador de Sentimentos Inteligente"
                                     style="aspect-ratio: 16 / 9; object-fit: contain;">
+
+                                <div class="slide-conteudo">
+                                    <h4>1. Interface inicial</h4>
+                                    <p>
+                                        Tela inicial da aplicação, preparada
+                                        para receber o texto que será submetido
+                                        à análise de sentimentos.
+                                    </p>
+                                </div>
+
                             </div>
 
                             <div class="carousel-item">
+
                                 <img
                                     src="img/analisador-de-sentimentos/sentimentos-02.jpg"
                                     class="d-block w-100 img-fluid"
-                                    alt="Texto inserido para análise de sentimentos"
+                                    alt="Texto inserido pelo usuário para análise de sentimentos"
                                     style="aspect-ratio: 16 / 9; object-fit: contain;">
+
+                                <div class="slide-conteudo">
+                                    <h4>2. Entrada do texto</h4>
+                                    <p>
+                                        Inserção da frase ou mensagem em
+                                        português que será processada pelo
+                                        modelo de Inteligência Artificial.
+                                    </p>
+                                </div>
+
                             </div>
 
                             <div class="carousel-item">
+
                                 <img
                                     src="img/analisador-de-sentimentos/sentimentos-03.jpg"
                                     class="d-block w-100 img-fluid"
                                     alt="Resultado da análise de sentimentos realizada pela aplicação"
                                     style="aspect-ratio: 16 / 9; object-fit: contain;">
+
+                                <div class="slide-conteudo">
+                                    <h4>3. Resultado da análise</h4>
+                                    <p>
+                                        Apresentação do resultado produzido
+                                        pelo modelo de IA, identificando
+                                        o sentimento associado ao texto
+                                        informado.
+                                    </p>
+                                </div>
+
                             </div>
 
                         </div>
