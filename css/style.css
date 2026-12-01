@@ -1,65 +1,692 @@
 
-/* ========================================
-   IDENTIDADE VISUAL
-   Preto, branco e ouro
-======================================== */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
-/* Configurações gerais da página */
-body {
-    background-color: #101010;
-    color: #F5F5F5;
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
+/* 1. IDENTIDADE VISUAL */
+
+:root {
+    --preto: #101010;
+    --grafite: #191919;
+    --ouro: #D1AE62;
+    --marfim: #F1EBDD;
+    --branco: #F7F5F0;
+    --cinza: #BDB8AE;
 }
 
-/* ========================================
-   CABEÇALHO
-======================================== */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--preto);
+    color: var(--marfim);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+/* 2. CABEÇALHO */
 
 header {
-    background-color: #101010 !important;
-    border-bottom: 1px solid #C5A253;
+    background: var(--preto) !important;
+    border-bottom: 1px solid #ffffff18;
 }
 
-/* Nome no cabeçalho */
 header h1 {
-    color: #C5A253;
-    font-weight: 700;
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
 }
 
-/* Links do menu */
-header nav a {
-    color: #F5F5F5 !important;
+.menu-principal a {
+    color: var(--branco);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
     transition: color 0.3s ease;
 }
 
-/* Efeito ao passar o mouse sobre os links */
-header nav a:hover {
-    color: #C5A253 !important;
+.menu-principal a:hover {
+    color: var(--ouro);
 }
 
-/* ========================================
-   SEÇÃO SOBRE
-======================================== */
+.menu-principal .botao-orcamento {
+    padding: 9px 16px;
+    color: var(--preto);
+    background: var(--ouro);
+    border: 1px solid var(--ouro);
+    border-radius: 5px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.menu-principal .botao-orcamento:hover {
+    color: var(--ouro);
+    background: transparent;
+    border-color: var(--ouro);
+}
+
+/* 3. APRESENTAÇÃO */
 
 #sobre {
-    background-color: #101010;
+    position: relative;
+    background: var(--preto);
+    padding-top: 90px !important;
+    padding-bottom: 90px !important;
 }
 
-/* Título da seção */
 #sobre h2 {
-    color: #C5A253;
-    font-weight: 700;
+    margin-bottom: 28px;
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
 }
 
-/* Texto de apresentação */
 #sobre p {
-    color: #D6D6D6;
+    max-width: 680px;
+    color: var(--cinza);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+/* Fotografia */
+
+.foto-perfil {
+    width: 100%;
+    max-width: 390px;
+    max-height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #D1AE6270;
+    border-radius: 18px;
+    box-shadow: 0 20px 55px #0008;
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease,
+        border-color 0.5s ease;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.035);
+    border-color: var(--ouro);
+    box-shadow: 0 25px 65px #D1AE6225;
+}
+
+/* 4. PROJETOS */
+
+#projetos {
+    position: relative;
+    background: var(--preto);
+    padding-top: 75px !important;
+    padding-bottom: 90px !important;
+    border-top: 1px solid #ffffff12;
+}
+
+.titulo-projetos {
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+#projetos .container > .text-center p {
+    color: var(--cinza);
+}
+
+/* 5. CARTÕES */
+
+.categoria-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--grafite);
+    border: 1px solid #343434;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px #0005;
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.categoria-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--ouro);
+    box-shadow: 0 20px 45px #0008;
+}
+
+/* Áreas dos ícones */
+
+.categoria-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    overflow: hidden;
+    border-bottom: 1px solid #D1AE6260;
+}
+
+.tecnologia-imagem {
+    background: #202B35;
+}
+
+.web-imagem {
+    background: #20332F;
+}
+
+.design-imagem {
+    background: #382D22;
+}
+
+.categoria-imagem i {
+    color: var(--ouro);
+    font-size: 3.5rem;
+    line-height: 1;
+    transition:
+        transform 0.4s ease,
+        color 0.4s ease;
+}
+
+.categoria-card:hover .categoria-imagem i {
+    color: var(--branco);
+    transform: scale(1.12);
+}
+
+/* Conteúdo dos cartões */
+
+.categoria-card .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 22px 20px;
+}
+
+.categoria-card .card-title {
+    margin: 0 0 8px;
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+}
+
+.categoria-card .card-text {
+    margin-bottom: 15px;
+    color: #D0CCC4;
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+/* Botões dos cartões */
+
+.categoria-card .btn-outline-warning {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: auto;
+    padding: 12px 0 5px;
+    color: var(--ouro);
+    background: transparent;
+    border: none;
+    border-top: 1px solid #D1AE6270;
+    border-radius: 0;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.categoria-card .btn-outline-warning:hover {
+    color: var(--branco);
+    background: transparent;
+    border-color: var(--ouro);
+}
+
+/* 6. MODAIS */
+
+.modal-content {
+    color: var(--marfim);
+    background: var(--grafite);
+    border: 1px solid #D1AE6260;
+    border-radius: 16px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #ffffff20;
+}
+
+.modal-title {
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-footer {
+    border-top: 1px solid #ffffff20;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* 7. CARROSSEL */
+
+.slide-imagem-reservada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    padding: 25px;
+    background: #242424;
+    border: 1px solid #ffffff15;
+    border-radius: 12px;
+    color: var(--cinza);
+    text-align: center;
+}
+
+.slide-conteudo {
+    padding: 25px 10px;
+}
+
+.slide-conteudo h3 {
+    margin-bottom: 12px;
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+.slide-conteudo p {
+    color: var(--cinza);
     line-height: 1.8;
 }
 
-/* Destaque do primeiro parágrafo */
-#sobre .lead {
-    color: #F5F5F5;
-    font-size: 1.2rem;
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+}
+
+/* 8. ATENDIMENTO REMOTO */
+
+#atendimento {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding-top: 85px !important;
+    padding-bottom: 85px !important;
+    background: #171615;
+    border-top: 1px solid #ffffff12;
+}
+
+/* Fundo de luzes douradas */
+
+#atendimento::before {
+    content: "";
+    position: absolute;
+    inset: -35%;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at 20% 35%,
+            #D1AE6225 0%,
+            #D1AE620C 20%,
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 80% 65%,
+            #B58B4320 0%,
+            #B58B430A 22%,
+            transparent 45%
+        );
+
+    animation: luzes-ambiente 18s ease-in-out infinite alternate;
+}
+
+/* Segunda camada de iluminação */
+
+#atendimento::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #D1AE6210,
+            transparent 55%
+        );
+
+    animation: brilho-suave 10s ease-in-out infinite alternate;
+}
+
+/* Movimento das luzes */
+
+@keyframes luzes-ambiente {
+    0% {
+        transform: translate(-4%, -2%) scale(1);
+    }
+
+    50% {
+        transform: translate(3%, 2%) scale(1.08);
+    }
+
+    100% {
+        transform: translate(-2%, 4%) scale(1.03);
+    }
+}
+
+@keyframes brilho-suave {
+    from {
+        opacity: 0.45;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.atendimento-conteudo {
+    position: relative;
+    z-index: 1;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.sobretitulo {
+    display: block;
+    margin-bottom: 16px;
+    color: var(--ouro);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.atendimento-conteudo h2,
+.contato-conteudo h2 {
+    max-width: 780px;
+    color: var(--marfim);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.2;
+}
+
+.atendimento-conteudo > p {
+    max-width: 760px;
+    margin-top: 20px;
+    color: var(--cinza);
+    font-size: 1.05rem;
+}
+
+/* Ícones animados do atendimento */
+
+.atendimento-icone {
+    display: inline-block;
+    color: var(--ouro);
+    font-size: 1.8rem;
+}
+
+.atendimento-conteudo .row > div:nth-child(1) .atendimento-icone {
+    animation: flutuar 3.5s ease-in-out infinite;
+}
+
+.atendimento-conteudo .row > div:nth-child(2) .atendimento-icone {
+    animation: pulsar 2.8s ease-in-out infinite;
+}
+
+.atendimento-conteudo .row > div:nth-child(3) .atendimento-icone {
+    animation: girar-suave 4s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes pulsar {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes girar-suave {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+}
+
+.atendimento-conteudo .row span {
+    color: var(--branco);
+    font-size: 0.95rem;
+}
+
+.atendimento-conteudo .nota-atendimento {
+    margin-top: 30px;
+    color: var(--cinza);
+    font-size: 0.85rem;
+}
+
+/* 9. CONTATO E CONTRATAÇÃO */
+
+#contato {
+    position: relative;
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+    background: var(--preto);
+    border-top: 1px solid #ffffff12;
+}
+
+.contato-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contato-conteudo h2 {
+    margin: 0 auto 22px;
+}
+
+.contato-conteudo > p {
+    max-width: 650px;
+    margin: 0 auto 32px;
+    color: var(--cinza);
+    font-size: 1.05rem;
+}
+
+/* Botão principal do WhatsApp */
+
+.botao-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 26px;
+    color: var(--preto);
+    background: var(--ouro);
+    border: 1px solid var(--ouro);
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease,
+        background 0.3s ease;
+}
+
+.botao-whatsapp:hover {
+    color: var(--ouro);
+    background: transparent;
+    transform: translateY(-3px);
+}
+
+.botao-whatsapp i {
+    font-size: 1.25rem;
+}
+
+/* 10. BOTÃO VOLTAR AO TOPO */
+
+.voltar-topo {
+    position: fixed;
+    right: 28px;
+    bottom: 35px;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 46px;
+    height: 46px;
+
+    color: var(--ouro);
+    background: var(--grafite);
+    border: 1px solid var(--ouro);
+    border-radius: 50%;
+
+    text-decoration: none;
+    box-shadow: 0 5px 20px #0008;
+
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease,
+        background 0.3s ease;
+}
+
+.voltar-topo:hover {
+    color: var(--preto);
+    background: var(--ouro);
+    transform: translateY(-4px);
+}
+
+.voltar-topo i {
+    font-size: 1.25rem;
+}
+
+/* 11. RODAPÉ */
+
+.rodape {
+    padding: 25px 0;
+    background: var(--grafite);
+    border-top: 1px solid #ffffff15;
+}
+
+.rodape p {
+    margin: 0;
+    color: var(--cinza);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+/* 12. RESPONSIVIDADE */
+
+@media (max-width: 767.98px) {
+
+    #sobre {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+
+    #projetos {
+        padding-top: 55px !important;
+        padding-bottom: 65px !important;
+    }
+
+    .foto-perfil {
+        max-width: 320px;
+        margin-top: 15px;
+    }
+
+    .categoria-card .card-body {
+        padding: 10px 20px 18px;
+    }
+
+    .categoria-card .card-title {
+        font-size: 1.6rem;
+    }
+
+    .categoria-imagem i {
+        font-size: 3rem;
+    }
+
+    .slide-imagem-reservada {
+        min-height: 200px;
+    }
+
+    #atendimento {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+
+    #contato {
+        padding-top: 70px !important;
+        padding-bottom: 70px !important;
+    }
+
+    .menu-principal {
+        margin-top: 10px;
+        gap: 15px !important;
+    }
+
+    .botao-whatsapp {
+        width: 100%;
+        max-width: 340px;
+        padding: 15px 18px;
+    }
+
+    .voltar-topo {
+        right: 18px;
+        bottom: 25px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
+/* 13. ACESSIBILIDADE: MOVIMENTO REDUZIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .foto-perfil,
+    .categoria-card,
+    .categoria-imagem i,
+    header nav a,
+    .botao-orcamento,
+    .botao-whatsapp,
+    .voltar-topo {
+        transition: none;
+    }
+
+    .atendimento-icone,
+    #atendimento::before,
+    #atendimento::after {
+        animation: none !important;
+    }
 }
