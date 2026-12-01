@@ -223,7 +223,7 @@
         </div>
     </section>
 
-    <!-- MODAL: SENTINELA PARANOÁ -->
+    <!-- MODAL: PROJETOS TECNOLÓGICOS -->
     <div class="modal fade" id="modalTecnologia" tabindex="-1"
         aria-labelledby="tituloModalTecnologia" aria-hidden="true">
 
@@ -232,7 +232,7 @@
 
                 <div class="modal-header">
                     <h2 class="modal-title" id="tituloModalTecnologia">
-                        Sentinela Paranoá
+                        Projetos tecnológicos
                     </h2>
 
                     <button type="button" class="btn-close btn-close-white"
@@ -240,6 +240,18 @@
                 </div>
 
                 <div class="modal-body">
+
+                    <!-- PROJETO 1: SENTINELA PARANOÁ -->
+                    <div class="slide-conteudo">
+                        <h3>Sentinela Paranoá</h3>
+
+                        <p>
+                            O Sentinela Paranoá é um projeto de monitoramento
+                            ambiental participativo da bacia do Lago Paranoá,
+                            permitindo que cidadãos registrem ocorrências e
+                            contribuam para a observação e preservação ambiental.
+                        </p>
+                    </div>
 
                     <!-- CARROSSEL DO SENTINELA -->
                     <div id="slidesSentinela" class="carousel slide">
@@ -288,16 +300,78 @@
 
                     </div>
 
-                    <!-- DESCRIÇÃO DO PROJETO -->
+                    <hr class="my-5">
+
+                    <!-- PROJETO 2: ANALISADOR DE SENTIMENTOS -->
                     <div class="slide-conteudo">
-                        <h3>Monitoramento ambiental participativo</h3>
+                        <h3>Analisador de Sentimentos Inteligente</h3>
 
                         <p>
-                            O Sentinela Paranoá é um projeto de monitoramento
-                            ambiental participativo da bacia do Lago Paranoá,
-                            permitindo que cidadãos registrem ocorrências e
-                            contribuam para a observação e preservação ambiental.
+                            Aplicação desenvolvida em Python que utiliza
+                            Inteligência Artificial para analisar textos em
+                            português brasileiro e identificar sentimentos
+                            expressos nas mensagens.
                         </p>
+
+                        <p>
+                            O projeto utiliza o modelo de análise de sentimentos
+                            bertweet-pt-sentiment, disponibilizado por meio da
+                            biblioteca Pysentimiento, com interface web desenvolvida
+                            em Flask.
+                        </p>
+
+                        <p>
+                            <strong>Tecnologias:</strong>
+                            Python, Flask, Inteligência Artificial,
+                            Pysentimiento, Hugging Face, HTML5 e CSS3.
+                        </p>
+                    </div>
+
+                    <!-- CARROSSEL DO ANALISADOR DE SENTIMENTOS -->
+                    <div id="slidesAnalisador" class="carousel slide">
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <img
+                                    src="img/analisador-de-sentimentos/sentimentos-01.jpg"
+                                    class="d-block w-100 img-fluid"
+                                    alt="Tela inicial do Analisador de Sentimentos Inteligente"
+                                    style="aspect-ratio: 16 / 9; object-fit: contain;">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img
+                                    src="img/analisador-de-sentimentos/sentimentos-02.jpg"
+                                    class="d-block w-100 img-fluid"
+                                    alt="Texto inserido para análise de sentimentos"
+                                    style="aspect-ratio: 16 / 9; object-fit: contain;">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img
+                                    src="img/analisador-de-sentimentos/sentimentos-03.jpg"
+                                    class="d-block w-100 img-fluid"
+                                    alt="Resultado da análise de sentimentos realizada pela aplicação"
+                                    style="aspect-ratio: 16 / 9; object-fit: contain;">
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button"
+                            data-bs-target="#slidesAnalisador"
+                            data-bs-slide="prev"
+                            aria-label="Imagem anterior do Analisador de Sentimentos">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button"
+                            data-bs-target="#slidesAnalisador"
+                            data-bs-slide="next"
+                            aria-label="Próxima imagem do Analisador de Sentimentos">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
                     </div>
 
                 </div>
