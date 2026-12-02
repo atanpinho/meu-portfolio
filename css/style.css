@@ -704,3 +704,324 @@ header h1 {
         animation: none !important;
     }
 }
+
+/* 14. PADRÃO VISUAL DE TODAS AS GALERIAS */
+
+/* Aplicação nos três modais */
+
+#modalTecnologia .modal-dialog,
+#modalWeb .modal-dialog,
+#modalDesign .modal-dialog {
+    width: calc(100% - 48px);
+    max-width: 1280px;
+}
+
+/* Acabamento das janelas */
+
+#modalTecnologia .modal-content,
+#modalWeb .modal-content,
+#modalDesign .modal-content {
+    overflow: hidden;
+    color: var(--marfim);
+    background: #171717;
+    border: 1px solid #D1AE6270;
+    border-radius: 14px;
+    box-shadow: 0 25px 90px #000b;
+}
+
+/* Cabeçalhos */
+
+#modalTecnologia .modal-header,
+#modalWeb .modal-header,
+#modalDesign .modal-header {
+    padding: 20px 28px;
+    background: #1C1C1C;
+    border-bottom: 1px solid #D1AE6235;
+}
+
+#modalTecnologia .modal-title,
+#modalWeb .modal-title,
+#modalDesign .modal-title {
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    letter-spacing: 0.3px;
+}
+
+/* Área interna */
+
+#modalTecnologia .modal-body,
+#modalWeb .modal-body,
+#modalDesign .modal-body {
+    padding: 28px 38px 20px;
+    background: #171717;
+}
+
+/* Área de apresentação dos carrosséis */
+
+#modalTecnologia .carousel-inner,
+#modalWeb .carousel-inner,
+#modalDesign .carousel-inner {
+    overflow: hidden;
+    background: #101010;
+    border: 1px solid #ffffff12;
+    border-radius: 10px;
+}
+
+/* Imagens dos projetos */
+
+#modalTecnologia .carousel-item > img,
+#modalWeb .carousel-item > img,
+#modalDesign .carousel-item > img {
+    display: block;
+    width: 100%;
+    max-height: min(68vh, 680px) !important;
+    margin: 0 auto;
+    object-fit: contain;
+    object-position: center;
+    background: #101010 !important;
+}
+
+/* Títulos dos projetos dentro das galerias */
+
+#modalTecnologia .titulo-projeto-modal,
+#modalWeb .titulo-projeto-modal,
+#modalDesign .titulo-projeto-modal {
+    margin-bottom: 18px;
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+/* Setas de navegação */
+
+#modalTecnologia .carousel-control-prev,
+#modalTecnologia .carousel-control-next,
+#modalWeb .carousel-control-prev,
+#modalWeb .carousel-control-next,
+#modalDesign .carousel-control-prev,
+#modalDesign .carousel-control-next {
+    width: 64px;
+    opacity: 1;
+}
+
+#modalTecnologia .carousel-control-prev-icon,
+#modalTecnologia .carousel-control-next-icon,
+#modalWeb .carousel-control-prev-icon,
+#modalWeb .carousel-control-next-icon,
+#modalDesign .carousel-control-prev-icon,
+#modalDesign .carousel-control-next-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #101010e8;
+    background-size: 42%;
+    border: 1px solid #D1AE62A0;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px #0008;
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Efeito de destaque das setas */
+
+#modalTecnologia .carousel-control-prev:hover .carousel-control-prev-icon,
+#modalTecnologia .carousel-control-next:hover .carousel-control-next-icon,
+#modalWeb .carousel-control-prev:hover .carousel-control-prev-icon,
+#modalWeb .carousel-control-next:hover .carousel-control-next-icon,
+#modalDesign .carousel-control-prev:hover .carousel-control-prev-icon,
+#modalDesign .carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+    transform: scale(1.08);
+}
+
+/* Conteúdo e descrições dos slides */
+
+#modalTecnologia .slide-conteudo,
+#modalWeb .slide-conteudo,
+#modalDesign .slide-conteudo {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px 12px 12px;
+}
+
+#modalTecnologia .slide-conteudo h3,
+#modalTecnologia .slide-conteudo h4,
+#modalWeb .slide-conteudo h3,
+#modalWeb .slide-conteudo h4,
+#modalDesign .slide-conteudo h3,
+#modalDesign .slide-conteudo h4 {
+    margin-bottom: 12px;
+    color: var(--ouro);
+    font-family: 'Playfair Display', serif;
+}
+
+#modalTecnologia .slide-conteudo h3,
+#modalWeb .slide-conteudo h3,
+#modalDesign .slide-conteudo h3 {
+    font-size: 1.8rem;
+}
+
+#modalTecnologia .slide-conteudo h4,
+#modalWeb .slide-conteudo h4,
+#modalDesign .slide-conteudo h4 {
+    font-size: clamp(1.3rem, 2vw, 1.65rem);
+}
+
+#modalTecnologia .slide-conteudo p,
+#modalWeb .slide-conteudo p,
+#modalDesign .slide-conteudo p {
+    max-width: 900px;
+    margin-bottom: 0;
+    color: #C8C2B8;
+    font-size: 0.96rem;
+    line-height: 1.85;
+}
+
+/* Espaçamento entre projetos tecnológicos */
+
+#modalTecnologia hr,
+#modalWeb hr,
+#modalDesign hr {
+    border-color: #D1AE6240;
+    opacity: 1;
+}
+
+/* Apresentações sem imagem cadastrada */
+
+#modalTecnologia .slide-imagem-reservada,
+#modalWeb .slide-imagem-reservada,
+#modalDesign .slide-imagem-reservada {
+    min-height: 360px;
+    background: #101010;
+    border: 1px solid #ffffff18;
+    border-radius: 10px;
+    color: var(--cinza);
+}
+
+/* 15. PADRÃO DAS GALERIAS EM CELULARES */
+
+@media (max-width: 767.98px) {
+
+    /* Janela ocupa toda a tela */
+
+    #modalTecnologia .modal-dialog,
+    #modalWeb .modal-dialog,
+    #modalDesign .modal-dialog {
+        width: 100%;
+        max-width: none;
+        min-height: 100%;
+        margin: 0;
+    }
+
+    #modalTecnologia .modal-content,
+    #modalWeb .modal-content,
+    #modalDesign .modal-content {
+        min-height: 100vh;
+        min-height: 100dvh;
+        border: none;
+        border-radius: 0;
+    }
+
+    /* Cabeçalhos */
+
+    #modalTecnologia .modal-header,
+    #modalWeb .modal-header,
+    #modalDesign .modal-header {
+        padding: 16px 18px;
+    }
+
+    #modalTecnologia .modal-title,
+    #modalWeb .modal-title,
+    #modalDesign .modal-title {
+        font-size: 1.1rem;
+    }
+
+    /* Conteúdo */
+
+    #modalTecnologia .modal-body,
+    #modalWeb .modal-body,
+    #modalDesign .modal-body {
+        padding: 18px 14px 28px;
+    }
+
+    /* Imagens */
+
+    #modalTecnologia .carousel-item > img,
+    #modalWeb .carousel-item > img,
+    #modalDesign .carousel-item > img {
+        max-height: 55vh !important;
+    }
+
+    /* Setas */
+
+    #modalTecnologia .carousel-control-prev,
+    #modalTecnologia .carousel-control-next,
+    #modalWeb .carousel-control-prev,
+    #modalWeb .carousel-control-next,
+    #modalDesign .carousel-control-prev,
+    #modalDesign .carousel-control-next {
+        width: 48px;
+    }
+
+    #modalTecnologia .carousel-control-prev-icon,
+    #modalTecnologia .carousel-control-next-icon,
+    #modalWeb .carousel-control-prev-icon,
+    #modalWeb .carousel-control-next-icon,
+    #modalDesign .carousel-control-prev-icon,
+    #modalDesign .carousel-control-next-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    /* Títulos e descrições */
+
+    #modalTecnologia .slide-conteudo,
+    #modalWeb .slide-conteudo,
+    #modalDesign .slide-conteudo {
+        padding: 20px 6px 10px;
+    }
+
+    #modalTecnologia .slide-conteudo h3,
+    #modalWeb .slide-conteudo h3,
+    #modalDesign .slide-conteudo h3 {
+        font-size: 1.45rem;
+    }
+
+    #modalTecnologia .slide-conteudo h4,
+    #modalWeb .slide-conteudo h4,
+    #modalDesign .slide-conteudo h4 {
+        font-size: 1.25rem;
+    }
+
+    #modalTecnologia .slide-conteudo p,
+    #modalWeb .slide-conteudo p,
+    #modalDesign .slide-conteudo p {
+        font-size: 0.9rem;
+        line-height: 1.75;
+    }
+
+    /* Espaço reservado para futuras imagens */
+
+    #modalTecnologia .slide-imagem-reservada,
+    #modalWeb .slide-imagem-reservada,
+    #modalDesign .slide-imagem-reservada {
+        min-height: 200px;
+    }
+}
+
+/* 16. ACESSIBILIDADE: MOVIMENTO REDUZIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #modalTecnologia .carousel-control-prev-icon,
+    #modalTecnologia .carousel-control-next-icon,
+    #modalWeb .carousel-control-prev-icon,
+    #modalWeb .carousel-control-next-icon,
+    #modalDesign .carousel-control-prev-icon,
+    #modalDesign .carousel-control-next-icon {
+        transition: none;
+    }
+}
